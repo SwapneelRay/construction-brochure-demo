@@ -62,7 +62,7 @@ export default function ServicesPage() {
               <h2 className="font-display text-2xl tracking-wide text-bone uppercase">
                 {item.name}
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-ash">{item.detail}</p>
+              <p className="mt-3 text-sm leading-relaxed text-mist">{item.detail}</p>
             </article>
           ))}
         </div>
